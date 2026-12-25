@@ -1,0 +1,20 @@
+# Databricks Data Architect Interview Guide, January 2027 edition
+# Q28. Metric views, materialized views or gold tables: how do you build the semantic layer? 🔴
+# Listing as printed in the book. Object names are fictional; change them for your workspace.
+
+version: 1.1
+source: sales.gold.fact_sales
+joins:
+  - name: product
+    source: sales.gold.dim_product
+    on: source.product_sk = product.product_sk
+fields:
+  - name: Category
+    expr: product.category
+  - name: Order Month
+    expr: DATE_TRUNC('MONTH', source.order_date)
+measures:
+  - name: Revenue
+    expr: SUM(source.net_amount)
+  - name: Margin Rate
+    expr: SUM(source.margin) / SUM(source.net_amount)
