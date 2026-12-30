@@ -57,6 +57,10 @@ Corrections, if any are found, go in [`ERRATA.md`](ERRATA.md).
 
 <p align="center"><a href="https://www.amazon.com/dp/B0HTC3R7JG"><b>Get the paperback on Amazon</b></a></p>
 
+## On the website
+
+- [Posts from this book](https://khokansarkar-books.github.io/books/databricks-data-architect-interview/#posts): short, practical fixes for real problems
+
 ## Also in The Databricks Interview Guide Series
 
 - **Databricks Data Engineer Interview Guide**: 111 questions with SQL and PySpark examples, from Spark fundamentals to production lakehouse design. [Kindle](https://www.amazon.com/dp/B0HV2236TZ) · [Paperback](https://www.amazon.com/dp/B0HTC71C9L)
